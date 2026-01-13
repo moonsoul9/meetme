@@ -7,8 +7,9 @@
     "build": "next build",
     "start": "next start",
     "lint": "eslint"
-  },  "dependencies": {
-    "next": "16.0.1",
+  },
+  "dependencies": {
+    "next": "16.0.10",
     "react": "19.2.0",
     "react-dom": "19.2.0",
     "react-icons": "^5.5.0",
